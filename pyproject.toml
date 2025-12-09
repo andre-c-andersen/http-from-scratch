@@ -1,0 +1,6 @@
+[project]
+name = "http-from-scratch"
+version = "0.1.0"
+description = "I'm learning http deeply by building a http server."
+requires-python = ">=3.12"
+dependencies = []
